@@ -1,0 +1,7 @@
+{
+    "dbName": "codemangement",
+    "dbHostId": "192.168.100.87",
+    "serviceName": "orcl19c",
+    "pass": "YWRyb2l0MTE=",
+    "dialect": "oracle"
+}
